@@ -23,6 +23,8 @@ docker compose up --build           # app on :8501, API on :8000 (uses demo/)
 ```
 
 ## Streamlit Community Cloud
+Deployed at **https://criteo-uplift-modeling.streamlit.app/** (repo `Litla8/criteo-uplift-modeling`, branch `main`).
+
 Same recipe as Project 6 (`turbofan-rul-predictive-maintenance/docs/07_deploy_streamlit_cloud.md`):
 1. Push the project to GitHub (data/, models/ are git-ignored; `demo/` is committed, 5.8 MB).
 2. On share.streamlit.io: **New app** → repository `Litla8/criteo-uplift-modeling`, branch `main`,

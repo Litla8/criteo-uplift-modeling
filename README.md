@@ -1,5 +1,9 @@
 # Marketing Campaign Intelligence & Uplift Modelling (Criteo)
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://criteo-uplift-modeling.streamlit.app/)
+
+**Live app:** https://criteo-uplift-modeling.streamlit.app/ (campaign simulator, segments, user scoring and A/B test planner)
+
 Who should we target with advertising? This project estimates, for each user, how much more
 likely they are to visit or convert **because** they are targeted (uplift), and turns that into
 a targeting policy under a budget. Built on the Criteo Uplift v2.1 randomised experiment
@@ -8,7 +12,7 @@ a targeting policy under a budget. Built on the Criteo Uplift v2.1 randomised ex
 > Status: **complete (10 of 10 steps)**. Campaign simulator (Streamlit), scoring API (FastAPI),
 > A/B test plan, model card, executive summary and technical report included.
 
-![Campaign simulator](docs/images/app_campaign_simulator.png)
+[![Campaign simulator](docs/images/app_campaign_simulator.png)](https://criteo-uplift-modeling.streamlit.app/)
 
 **Headline:** contacting only the ~11% of users whose predicted incremental value beats the contact
 cost earns **~44k net value per 1M users, about 7× contacting everyone** (6.5k), measured on a
@@ -120,6 +124,8 @@ Or run everything with `.\run_pipeline.ps1`.
   Details in `docs/02_experiment_and_eda.md` and `docs/04_experiment_estimates.md`.
 
 ## The app
+Try it live at **https://criteo-uplift-modeling.streamlit.app/** (runs from the committed `demo/` bundle), or locally with `streamlit run app/dashboard.py`.
+
 | Tab | What it does |
 |---|---|
 | Campaign simulator | set value per conversion / visit and cost per contact; see the recommended share, net value with CI, and every policy's curve |
@@ -139,8 +145,8 @@ experiment (Criteo): audited the experiment (SRM, covariate balance, corrected a
 doubly robust AIPW), trained S/T/X/DR meta-learners on LightGBM, and evaluated them with
 pre-registered, cross-fitted doubly robust metrics and paired bootstrap CIs (+20% visit uplift in
 the top decile vs a response model); turned scores into a money-based targeting policy that earns
-~7× the net value of blanket targeting, and shipped a Streamlit campaign simulator, FastAPI
-scoring service, A/B rollout plan and model card.
+~7× the net value of blanket targeting, and shipped a Streamlit campaign simulator (live:
+criteo-uplift-modeling.streamlit.app), FastAPI scoring service, A/B rollout plan and model card.
 
 ## Data and license
 Criteo AI Lab, *Criteo Uplift Prediction Dataset* v2.1, CC BY-NC-SA 4.0. Not redistributed here.
