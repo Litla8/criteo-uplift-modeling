@@ -1,0 +1,117 @@
+{
+  "full": {
+    "rows": 13979592,
+    "treated_share": 0.85,
+    "visit": {
+      "rate_t": 0.048543,
+      "rate_c": 0.038201,
+      "uplift": 0.010342,
+      "se": 0.000146,
+      "lo": 0.010056,
+      "hi": 0.010629
+    },
+    "conversion": {
+      "rate_t": 0.003089,
+      "rate_c": 0.001938,
+      "uplift": 0.001152,
+      "se": 3.4e-05,
+      "lo": 0.001085,
+      "hi": 0.001219
+    },
+    "max_abs_smd_treat_vs_control": 0.0488
+  },
+  "splits": {
+    "train": {
+      "rows": 7828571,
+      "treated_share": 0.85,
+      "visit": {
+        "rate_t": 0.048543,
+        "rate_c": 0.0382,
+        "uplift": 0.010343,
+        "se": 0.000196,
+        "lo": 0.00996,
+        "hi": 0.010726
+      },
+      "conversion": {
+        "rate_t": 0.003089,
+        "rate_c": 0.001937,
+        "uplift": 0.001152,
+        "se": 4.6e-05,
+        "lo": 0.001062,
+        "hi": 0.001242
+      },
+      "max_abs_smd_treat_vs_control": 0.048
+    },
+    "valid": {
+      "rows": 1957143,
+      "treated_share": 0.85,
+      "visit": {
+        "rate_t": 0.048544,
+        "rate_c": 0.038202,
+        "uplift": 0.010342,
+        "se": 0.000391,
+        "lo": 0.009575,
+        "hi": 0.011108
+      },
+      "conversion": {
+        "rate_t": 0.00309,
+        "rate_c": 0.001938,
+        "uplift": 0.001152,
+        "se": 9.2e-05,
+        "lo": 0.000971,
+        "hi": 0.001332
+      },
+      "max_abs_smd_treat_vs_control": 0.0472
+    },
+    "test": {
+      "rows": 4193878,
+      "treated_share": 0.85,
+      "visit": {
+        "rate_t": 0.048543,
+        "rate_c": 0.038202,
+        "uplift": 0.010342,
+        "se": 0.000267,
+        "lo": 0.009818,
+        "hi": 0.010865
+      },
+      "conversion": {
+        "rate_t": 0.003089,
+        "rate_c": 0.001938,
+        "uplift": 0.001152,
+        "se": 6.3e-05,
+        "lo": 0.001029,
+        "hi": 0.001275
+      },
+      "max_abs_smd_treat_vs_control": 0.0511
+    }
+  },
+  "shares": {
+    "train": 0.56,
+    "valid": 0.14,
+    "test": 0.3
+  },
+  "max_abs_smd_split_vs_rest": {
+    "train": 0.00115,
+    "valid": 0.00117,
+    "test": 0.00164
+  },
+  "test_rows_with_feature_vector_seen_in_train": 0.1767,
+  "checks": {
+    "complete_and_disjoint": true,
+    "treated_share_matches": true,
+    "visit_rate_matches": true,
+    "no_feature_drift_between_splits": true
+  },
+  "passed": true,
+  "config": {
+    "test_fraction": 0.3,
+    "validation_fraction": 0.2,
+    "random_seed": 42,
+    "strata": [
+      "treatment",
+      "visit",
+      "conversion"
+    ],
+    "dev_fraction": 0.1
+  }
+}

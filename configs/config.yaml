@@ -1,0 +1,59 @@
+# Central configuration for the Criteo uplift-modelling project.
+# Paths are relative to the project root.
+
+paths:
+  raw_file: data/raw/criteo-uplift-v2.1.csv     # 3.2 GB CSV from Criteo AI Lab (not committed)
+  interim_dir: data/interim                     # parquet copy + development sample
+  processed_dir: data/processed                 # train / validation / test splits (Step 3)
+  models_dir: models
+  reports_dir: reports
+
+# Column roles (see data/README.md). Only `features` may ever be model inputs.
+columns:
+  features: [f0, f1, f2, f3, f4, f5, f6, f7, f8, f9, f10, f11]  # pre-treatment, anonymised
+  treatment: treatment          # randomised assignment: 1 = eligible to see ads, 0 = held-out control
+  outcomes: [visit, conversion] # post-treatment outcomes
+  post_treatment: [exposure, visit, conversion]  # never use as features (leakage)
+
+# Design facts we validate against (Criteo dataset documentation, v2.1)
+experiment:
+  expected_treatment_ratio: 0.85   # treated share by design
+  srm_alpha: 0.001                 # sample-ratio-mismatch test threshold (chi-square)
+  balance_smd_threshold: 0.1       # |standardised mean difference| above this = imbalance flag
+  primary_ate_estimator: aipw      # Step 4: simple difference overstates the effect (residual imbalance)
+  propensity_clip: 0.01
+
+# Business decision (see docs/01_problem_brief.md)
+decision:
+  primary_outcome: visit           # most signal (4.7% base rate); used to rank and compare models
+  business_outcome: conversion     # what pays the bills (0.29% base rate); reported alongside
+  # Scenario assumptions in relative money units, NOT real Criteo figures.
+  # The policy step (Step 9) runs a sensitivity analysis over these.
+  value_per_conversion: 50.0
+  value_per_visit: 1.0
+  cost_per_contact: 0.05           # cost of targeting one user (ad impressions bought)
+  budget_fractions: [0.1, 0.2, 0.3]  # uplift@K / contact capacity scenarios
+
+# Customer segments (Step 8). Model-based labels from the S-learner (visit): baseline = predicted
+# visit probability without ads, uplift = predicted visit uplift. Thresholds chosen on validation.
+segments:
+  model: s_learner
+  uplift_high: 0.01        # >= 1 pt predicted uplift -> persuadable
+  uplift_negative: -0.002  # < -0.2 pt predicted uplift -> sleeping dog
+  baseline_high: 0.10      # >= 10% visit probability without ads (and low uplift) -> sure thing
+  policy_budget: 0.10      # coverage check: who does a 10% uplift-targeting policy leave out?
+
+# Development sample (the full data is ~14M rows; most iteration uses a sample)
+sample:
+  fraction: 0.10                   # 10% random sample, stratified by treatment x visit
+  random_seed: 42
+
+# Train / validation / test split (Step 3); stratified by treatment x outcome
+split:
+  test_fraction: 0.30
+  validation_fraction: 0.20        # share of the remaining train data
+  random_seed: 42
+
+# CSV -> parquet conversion
+ingestion:
+  chunksize: 1000000

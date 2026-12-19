@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    image: criteo-uplift
+    ports: ["8501:8501"]
+  api:
+    image: criteo-uplift
+    depends_on: [app]
+    command: ["uvicorn", "app.api:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports: ["8000:8000"]
+    volumes:
+      - ./reports/monitoring:/app/reports/monitoring
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]

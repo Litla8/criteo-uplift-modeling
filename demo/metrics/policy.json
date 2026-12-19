@@ -1,0 +1,460 @@
+{
+  "assumptions": {
+    "value_per_conversion": 50.0,
+    "value_per_visit": 1.0,
+    "cost_per_contact": 0.05
+  },
+  "value_score_learner": "dr_learner",
+  "validation_choice": {
+    "s_learner": {
+      "fraction": 0.12500006386860849,
+      "net_value": 45036.26678410888
+    },
+    "dr_learner": {
+      "fraction": 0.13999998978102265,
+      "net_value": 45111.423250074455
+    }
+  },
+  "policies": {
+    "everyone": {
+      "share_targeted": 1.0,
+      "contacts": 1000000.0,
+      "incremental_visits": 7344.693109703241,
+      "incremental_conversions": 983.8917874454788,
+      "gross_value": 56539.282481977185,
+      "cost": 50000.0,
+      "net_value": 6539.282481977185,
+      "roi": 0.1307856496395437,
+      "cost_per_incremental_conversion": 50.81859675830528,
+      "net_value_ci": [
+        641.632668261747,
+        12684.380201995504
+      ]
+    },
+    "random@10": {
+      "share_targeted": 0.10000004768855937,
+      "contacts": 100000.04768855937,
+      "incremental_visits": 621.2589730292545,
+      "incremental_conversions": 128.81621401841073,
+      "gross_value": 7062.069673949792,
+      "cost": 5000.0023844279685,
+      "net_value": 2062.067289521823,
+      "roi": 0.4124132612304217,
+      "cost_per_incremental_conversion": 38.815008052583785,
+      "net_value_ci": [
+        233.8631648645424,
+        3796.8126228605543
+      ],
+      "diff_vs_response_conversion": [
+        -42388.843774390574,
+        -47343.74027834893,
+        -36910.99621689442
+      ]
+    },
+    "random@20": {
+      "share_targeted": 0.20000009537711874,
+      "contacts": 200000.09537711873,
+      "incremental_visits": 1308.3273636500383,
+      "incremental_conversions": 205.98796784182278,
+      "gross_value": 11607.725755741178,
+      "cost": 10000.004768855937,
+      "net_value": 1607.7209868852406,
+      "roi": 0.1607720220186629,
+      "cost_per_incremental_conversion": 48.54654800291488,
+      "net_value_ci": [
+        -1327.222811441504,
+        4041.062000248022
+      ],
+      "diff_vs_response_conversion": [
+        -41565.1323747333,
+        -46106.94279178249,
+        -36730.89160750449
+      ]
+    },
+    "random@30": {
+      "share_targeted": 0.29999990462288123,
+      "contacts": 299999.90462288127,
+      "incremental_visits": 2197.7710866849193,
+      "incremental_conversions": 326.7249139067951,
+      "gross_value": 18534.016782024675,
+      "cost": 14999.995231144065,
+      "net_value": 3534.0215508806104,
+      "roi": 0.23560151162868517,
+      "cost_per_incremental_conversion": 45.91016660401697,
+      "net_value_ci": [
+        277.69715228569004,
+        6742.319779139496
+      ],
+      "diff_vs_response_conversion": [
+        -35993.495777631855,
+        -40605.14473268984,
+        -31498.016892393254
+      ]
+    },
+    "response_visit@10": {
+      "share_targeted": 0.10000004768855937,
+      "contacts": 100000.04768855937,
+      "incremental_visits": 5028.238439285244,
+      "incremental_conversions": 826.0478760109982,
+      "gross_value": 46330.63223983515,
+      "cost": 5000.0023844279685,
+      "net_value": 41330.62985540718,
+      "roi": 8.266122029086924,
+      "cost_per_incremental_conversion": 6.052920816857591,
+      "net_value_ci": [
+        36205.231352366165,
+        46883.57242099401
+      ],
+      "diff_vs_response_conversion": [
+        -3189.4957804795004,
+        -4714.300124540628,
+        -1572.8811489160278
+      ]
+    },
+    "response_visit@20": {
+      "share_targeted": 0.20000009537711874,
+      "contacts": 200000.09537711873,
+      "incremental_visits": 6646.346197371041,
+      "incremental_conversions": 931.1600249758426,
+      "gross_value": 53204.34744616317,
+      "cost": 10000.004768855937,
+      "net_value": 43204.342677307235,
+      "roi": 4.320432207378845,
+      "cost_per_incremental_conversion": 10.739297758315356,
+      "net_value_ci": [
+        37528.36929721528,
+        48823.612975820135
+      ],
+      "diff_vs_response_conversion": [
+        59.26466815620428,
+        -839.1981585438392,
+        996.4164435560075
+      ]
+    },
+    "response_visit@30": {
+      "share_targeted": 0.29999990462288123,
+      "contacts": 299999.90462288127,
+      "incremental_visits": 6911.62839545393,
+      "incremental_conversions": 954.7000810941375,
+      "gross_value": 54646.63245016081,
+      "cost": 14999.995231144065,
+      "net_value": 39646.637219016746,
+      "roi": 2.643109988241833,
+      "cost_per_incremental_conversion": 15.711735578730929,
+      "net_value_ci": [
+        34041.081117949456,
+        45474.88763498658
+      ],
+      "diff_vs_response_conversion": [
+        32.468034462118496,
+        -419.666941660076,
+        506.7787426000755
+      ]
+    },
+    "response_conversion@10": {
+      "share_targeted": 0.10000004768855937,
+      "contacts": 100000.04768855937,
+      "incremental_visits": 5445.93355646961,
+      "incremental_conversions": 878.8444505434294,
+      "gross_value": 49388.15608364108,
+      "cost": 5000.0023844279685,
+      "net_value": 44388.15369921311,
+      "roi": 8.877626506230435,
+      "cost_per_incremental_conversion": 5.689291638965508,
+      "net_value_ci": [
+        39299.80692018236,
+        49710.030551416945
+      ]
+    },
+    "response_conversion@20": {
+      "share_targeted": 0.20000009537711874,
+      "contacts": 200000.09537711873,
+      "incremental_visits": 6667.243426046484,
+      "incremental_conversions": 929.8768682981467,
+      "gross_value": 53161.08684095382,
+      "cost": 10000.004768855937,
+      "net_value": 43161.08207209789,
+      "roi": 4.316106148920945,
+      "cost_per_incremental_conversion": 10.75411714150699,
+      "net_value_ci": [
+        37646.1601315672,
+        48681.61802778415
+      ]
+    },
+    "response_conversion@30": {
+      "share_targeted": 0.29999990462288123,
+      "contacts": 299999.90462288127,
+      "incremental_visits": 6893.557768213863,
+      "incremental_conversions": 953.804579057815,
+      "gross_value": 54583.78672110461,
+      "cost": 14999.995231144065,
+      "net_value": 39583.791489960546,
+      "roi": 2.63892027163941,
+      "cost_per_incremental_conversion": 15.726486914081839,
+      "net_value_ci": [
+        33693.47008549353,
+        45230.7141770405
+      ]
+    },
+    "visit_uplift@10": {
+      "share_targeted": 0.10000004768855937,
+      "contacts": 100000.04768855937,
+      "incremental_visits": 6031.640007082505,
+      "incremental_conversions": 832.1115575045069,
+      "gross_value": 47637.21788230785,
+      "cost": 5000.0023844279685,
+      "net_value": 42637.21549787988,
+      "roi": 8.52743903296315,
+      "cost_per_incremental_conversion": 6.0088125676597,
+      "net_value_ci": [
+        37712.69048126795,
+        47386.291784433044
+      ],
+      "diff_vs_response_conversion": [
+        -1709.016615768833,
+        -4336.014618225937,
+        1324.441496193471
+      ]
+    },
+    "visit_uplift@20": {
+      "share_targeted": 0.20000009537711874,
+      "contacts": 200000.09537711873,
+      "incremental_visits": 6792.419518541467,
+      "incremental_conversions": 924.9987186432463,
+      "gross_value": 53042.355450703784,
+      "cost": 10000.004768855937,
+      "net_value": 43042.35068184785,
+      "roi": 4.304233015558068,
+      "cost_per_incremental_conversion": 10.810830942040193,
+      "net_value_ci": [
+        37441.80409156492,
+        48556.674150537954
+      ],
+      "diff_vs_response_conversion": [
+        -33.636978875838565,
+        -2044.7530567122576,
+        2114.720487110654
+      ]
+    },
+    "visit_uplift@30": {
+      "share_targeted": 0.29999990462288123,
+      "contacts": 299999.90462288127,
+      "incremental_visits": 6916.943223240036,
+      "incremental_conversions": 941.7972634609386,
+      "gross_value": 54006.806396286964,
+      "cost": 14999.995231144065,
+      "net_value": 39006.8111651429,
+      "roi": 2.600454904422514,
+      "cost_per_incremental_conversion": 15.926989611354074,
+      "net_value_ci": [
+        33423.91709621761,
+        44704.45243492839
+      ],
+      "diff_vs_response_conversion": [
+        -504.2280768528146,
+        -2140.1562800528222,
+        1242.8998491066257
+      ]
+    },
+    "value_score@10": {
+      "share_targeted": 0.10000004768855937,
+      "contacts": 100000.04768855937,
+      "incremental_visits": 5740.923980658436,
+      "incremental_conversions": 865.807003311521,
+      "gross_value": 49031.27414623449,
+      "cost": 5000.0023844279685,
+      "net_value": 44031.27176180652,
+      "roi": 8.806250152787472,
+      "cost_per_incremental_conversion": 5.774961816321722,
+      "net_value_ci": [
+        38804.99697973588,
+        49377.33641829338
+      ],
+      "diff_vs_response_conversion": [
+        -311.7544270930442,
+        -1560.5832593199054,
+        895.282274895793
+      ]
+    },
+    "value_score@20": {
+      "share_targeted": 0.20000009537711874,
+      "contacts": 200000.09537711873,
+      "incremental_visits": 6630.804353987007,
+      "incremental_conversions": 919.7918190139845,
+      "gross_value": 52620.39530468623,
+      "cost": 10000.004768855937,
+      "net_value": 42620.390535830295,
+      "roi": 4.262037021078974,
+      "cost_per_incremental_conversion": 10.872030564020376,
+      "net_value_ci": [
+        37259.816690499945,
+        48011.93905539442
+      ],
+      "diff_vs_response_conversion": [
+        -530.1114967363884,
+        -1918.5597379495637,
+        727.9415605229764
+      ]
+    },
+    "value_score@30": {
+      "share_targeted": 0.29999990462288123,
+      "contacts": 299999.90462288127,
+      "incremental_visits": 6951.577314438282,
+      "incremental_conversions": 944.0933269057301,
+      "gross_value": 54156.24365972479,
+      "cost": 14999.995231144065,
+      "net_value": 39156.24842858072,
+      "roi": 2.6104173918190128,
+      "cost_per_incremental_conversion": 15.888254692262906,
+      "net_value_ci": [
+        33385.945565785725,
+        44959.386327048254
+      ],
+      "diff_vs_response_conversion": [
+        -480.02248999336365,
+        -1456.9271021871577,
+        634.4137808161187
+      ]
+    },
+    "value_score@break_even": {
+      "share_targeted": 0.11178675202282946,
+      "contacts": 111786.75202282947,
+      "incremental_visits": 5926.916349957003,
+      "incremental_conversions": 882.3609338862533,
+      "gross_value": 50044.96304426967,
+      "cost": 5589.337601141474,
+      "net_value": 44455.6254431282,
+      "roi": 7.95364828813513,
+      "cost_per_incremental_conversion": 6.334525233935624,
+      "net_value_ci": [
+        39171.81691857937,
+        49521.71695954783
+      ]
+    },
+    "value_score@1.5x_cost": {
+      "share_targeted": 0.08022384055997814,
+      "contacts": 80223.84055997814,
+      "incremental_visits": 5264.9815447946585,
+      "incremental_conversions": 830.4411964097308,
+      "gross_value": 46787.0413652812,
+      "cost": 4011.192027998907,
+      "net_value": 42775.84933728229,
+      "roi": 10.664124040608995,
+      "cost_per_incremental_conversion": 4.830193932262277,
+      "net_value_ci": [
+        37939.60587821471,
+        48006.969818993624
+      ]
+    }
+  },
+  "best_budget": {
+    "random": {
+      "fraction": 0.939999923698305,
+      "net_value": 6932.195330457652
+    },
+    "response_visit": {
+      "fraction": 0.16500003099756358,
+      "net_value": 43698.073925053504
+    },
+    "response_conversion": {
+      "fraction": 0.15000007153283906,
+      "net_value": 44995.14247596052
+    },
+    "visit_uplift": {
+      "fraction": 0.1599998855474575,
+      "net_value": 44434.48822305923
+    },
+    "value_score": {
+      "fraction": 0.12999996661800844,
+      "net_value": 44627.93689332928
+    }
+  },
+  "value_score_level_check": {
+    "predicted_net_top20": 33639.23348586016,
+    "measured_net_top20": 42620.390535830295
+  },
+  "sensitivity": [
+    {
+      "value_per_conversion": 25,
+      "cost_per_contact": 0.02,
+      "best_fraction": 0.1599998855474575,
+      "best_net_value": 26319.917394736312,
+      "target_everyone_net_value": 11941.987795840207,
+      "break_even_rule_fraction": 0.16758975821423513,
+      "gain_vs_everyone": 14377.929598896106
+    },
+    {
+      "value_per_conversion": 25,
+      "cost_per_contact": 0.05,
+      "best_fraction": 0.08500008822383484,
+      "best_net_value": 22643.66247173913,
+      "target_everyone_net_value": -18058.012204159793,
+      "break_even_rule_fraction": 0.08128324190641692,
+      "gain_vs_everyone": 40701.674675898925
+    },
+    {
+      "value_per_conversion": 25,
+      "cost_per_contact": 0.1,
+      "best_fraction": 0.07500003576641953,
+      "best_net_value": 18699.40638842129,
+      "target_everyone_net_value": -68058.01220415981,
+      "break_even_rule_fraction": 0.05164170250064499,
+      "gain_vs_everyone": 86757.41859258109
+    },
+    {
+      "value_per_conversion": 50,
+      "cost_per_contact": 0.02,
+      "best_fraction": 0.18499989746959736,
+      "best_net_value": 48869.425459623504,
+      "target_everyone_net_value": 36539.28248197717,
+      "break_even_rule_fraction": 0.3146026183880409,
+      "gain_vs_everyone": 12330.142977646334
+    },
+    {
+      "value_per_conversion": 50,
+      "cost_per_contact": 0.05,
+      "best_fraction": 0.12999996661800844,
+      "best_net_value": 44627.93689332928,
+      "target_everyone_net_value": 6539.282481977171,
+      "break_even_rule_fraction": 0.11178675202282946,
+      "gain_vs_everyone": 38088.65441135211
+    },
+    {
+      "value_per_conversion": 50,
+      "cost_per_contact": 0.1,
+      "best_fraction": 0.09499990223845328,
+      "best_net_value": 39199.11544632142,
+      "target_everyone_net_value": -43460.71751802283,
+      "break_even_rule_fraction": 0.06661710235729318,
+      "gain_vs_everyone": 82659.83296434424
+    },
+    {
+      "value_per_conversion": 100,
+      "cost_per_contact": 0.02,
+      "best_fraction": 0.30500005007298736,
+      "best_net_value": 95500.10023756098,
+      "target_everyone_net_value": 85733.87185425113,
+      "break_even_rule_fraction": 0.9955797474318518,
+      "gain_vs_everyone": 9766.228383309848
+    },
+    {
+      "value_per_conversion": 100,
+      "cost_per_contact": 0.05,
+      "best_fraction": 0.20000009537711874,
+      "best_net_value": 88993.8448100882,
+      "target_everyone_net_value": 55733.87185425114,
+      "break_even_rule_fraction": 0.19371522013754333,
+      "gain_vs_everyone": 33259.97295583705
+    },
+    {
+      "value_per_conversion": 100,
+      "cost_per_contact": 0.1,
+      "best_fraction": 0.1150000071532839,
+      "best_net_value": 82380.20511424534,
+      "target_everyone_net_value": 5733.871854251112,
+      "break_even_rule_fraction": 0.09574765884939905,
+      "gain_vs_everyone": 76646.33325999422
+    }
+  ],
+  "n_boot": 300
+}

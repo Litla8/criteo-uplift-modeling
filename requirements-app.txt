@@ -1,0 +1,13 @@
+# Minimal runtime for the app and API (used by the Docker image)
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+pyarrow>=14.0
+pyyaml>=6.0
+scikit-learn>=1.3
+lightgbm>=4.0
+joblib>=1.3
+altair>=5.0
+streamlit>=1.50
+fastapi>=0.110
+uvicorn>=0.27

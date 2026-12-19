@@ -1,0 +1,21 @@
+{
+ "treated": {
+  "n": 3564796,
+  "mean": 0.20301217797596272,
+  "sd": 2.835438716889308,
+  "visit_rate": 0.04854331075326611,
+  "conversion_rate": 0.0030893773444539323
+ },
+ "control": {
+  "n": 629082,
+  "mean": 0.13508890732845638,
+  "sd": 2.249021044311718,
+  "visit_rate": 0.038201697076056855,
+  "conversion_rate": 0.0019377442050479907
+ },
+ "prices": {
+  "value_per_conversion": 50.0,
+  "value_per_visit": 1.0,
+  "cost_per_contact": 0.05
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "valid": {
+    "propensity_auc": 0.5079950836190571,
+    "propensity_range": [
+      0.7739066732403717,
+      0.9542395451621367
+    ],
+    "mu0_visit_auc": 0.9432913494640887,
+    "mu0_visit_mean_pred_vs_obs": [
+      0.03822262153969241,
+      0.0382020022413658
+    ],
+    "mu1_visit_auc": 0.9464214731870206,
+    "mu1_visit_mean_pred_vs_obs": [
+      0.048535242628190645,
+      0.04854373600902155
+    ],
+    "mu0_conversion_auc": 0.9498076388065226,
+    "mu0_conversion_mean_pred_vs_obs": [
+      0.0015474261448203972,
+      0.0019382023428744664
+    ],
+    "mu1_conversion_auc": 0.9481223682890715,
+    "mu1_conversion_mean_pred_vs_obs": [
+      0.0030378165861593746,
+      0.0030897370237056164
+    ]
+  },
+  "test": {
+    "note": "not examined until Step 7"
+  }
+}
